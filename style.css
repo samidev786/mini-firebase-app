@@ -1,0 +1,140 @@
+/* ===== Global Styles ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ===== Container for all pages ===== */
+.container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* ===== Headings ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+h2, h3 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* ===== Forms ===== */
+form input,
+form button {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+form button {
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+/* ===== Signup Button ===== */
+#signupBtn {
+  background: #007bff;
+  color: #fff;
+}
+
+#signupBtn:hover {
+  background: #0056b3;
+}
+
+/* ===== Login Button ===== */
+#loginBtn {
+  background: #28a745;
+  color: #fff;
+}
+
+#loginBtn:hover {
+  background: #1e7e34;
+}
+
+/* ===== Links ===== */
+a {
+  display: block;
+  text-align: center;
+  color: #007bff;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Dashboard Styles ===== */
+#dashboard {
+  display: block;
+  text-align: center;
+}
+
+#dashboard img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 3px solid #007bff;
+}
+
+#logoutBtn {
+  background: #dc3545;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+#logoutBtn:hover {
+  background: #a71d2a;
+}
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  form input, form button {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  #dashboard img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+#loaderGif{
+  width: 100px;
+  display: block;
+  margin: auto;
+}

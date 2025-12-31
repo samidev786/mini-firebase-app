@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<link rel="icon" href="https://cdn3.vectorstock.com/i/1000x1000/95/87/letter-s-luxury-logo-with-crown-symbol-vector-47899587.jpg" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Register</h1>
+  <form onsubmit="register(event)">
+    <input type="text" id="nameInput" placeholder="Full Name" required>
+    <input type="email" id="emailInput" placeholder="Email" required>
+    <input type="password" id="passwordInput" placeholder="Password" required>
+    <input type="date" id="dobInput" required>
+    <input type="number" id="numberInput" placeholder="Phone Number" required>
+    <input type="file" id="fileInput" accept="image/*" required>
+      <img src="https://media1.tenor.com/m/WX_LDjYUrMsAAAAC/loading.gif" alt="" style="display: none;" id="loaderGif">
+    <button type="submit" id="signupBtn">Register</button>
+    <a href="./login.html">Go to login</a>
+  </form>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyAgWEfuN8gh1FvDIDKwiQEz99yeb10AG3o",
+  authDomain: "ecom-web-9e06e.firebaseapp.com",
+  databaseURL: "https://ecom-web-9e06e-default-rtdb.firebaseio.com",
+  projectId: "ecom-web-9e06e",
+  storageBucket: "ecom-web-9e06e.firebasestorage.app",
+  messagingSenderId: "144239349498",
+  appId: "1:144239349498:web:77cd10354d6691fd8d4343"
+};
+firebase.initializeApp(firebaseConfig);
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
+
+

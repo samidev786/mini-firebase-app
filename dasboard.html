@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<title>Dashboard</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+  #dashboard h1,#dashboard h2{
+display: flex;
+justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<div class="container" id="dashboard">
+  <h1>Loading....</h1>
+<div class="box">
+  <h1>Welcome, <span id="name"></span></h1>
+  <h2>Email: <span id="email"></span></h2>
+  <h2>Phone:<span id="number"></span></h2>
+  <h2>DOB<span id="dob"></span></h2>
+  <img src="" id="img" alt="Profile Picture">
+</div>
+  <br>
+  <button id="logoutBtn" onclick="logout()">Logout</button>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyAgWEfuN8gh1FvDIDKwiQEz99yeb10AG3o",
+  authDomain: "ecom-web-9e06e.firebaseapp.com",
+  databaseURL: "https://ecom-web-9e06e-default-rtdb.firebaseio.com",
+  projectId: "ecom-web-9e06e",
+  storageBucket: "ecom-web-9e06e.firebasestorage.app",
+  messagingSenderId: "144239349498",
+  appId: "1:144239349498:web:77cd10354d6691fd8d4343"
+};
+firebase.initializeApp(firebaseConfig);
+</script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="./dashboard.js"></script>
+</body>
+</html>
